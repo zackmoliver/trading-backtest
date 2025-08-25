@@ -1,0 +1,41 @@
+{
+  "n_rows": 376,
+  "n_features": 29,
+  "classifier": {
+    "auc": 0.9751683501683501
+  },
+  "regressor": {
+    "rmse": 203.33757956780656
+  },
+  "features": [
+    "width",
+    "k_short",
+    "k_long",
+    "sub_momentum",
+    "sub_trend",
+    "sub_earnings",
+    "sub_options_iv",
+    "sub_sentiment",
+    "sub_sector",
+    "score",
+    "price",
+    "iv_rank",
+    "earnings_in_days",
+    "ema20",
+    "ema50",
+    "ema200",
+    "rsi14",
+    "macd",
+    "macd_sig",
+    "macd_hist",
+    "bb_width",
+    "atr14",
+    "fib_conf",
+    "golden_cross",
+    "higher_highs_5",
+    "higher_lows_5",
+    "body_ratio",
+    "indicator_conf",
+    "open_date_norm"
+  ]
+}

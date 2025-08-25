@@ -1,0 +1,9 @@
+data_dir: data
+risk_profile: moderate
+fees_per_contract: 0.65
+slippage_fraction_of_spread: 0.3
+min_oi: 50
+min_volume: 10
+min_pop: 0.5
+train_months: 12
+test_months: 3

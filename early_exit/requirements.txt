@@ -1,0 +1,8 @@
+pandas
+numpy
+pyyaml
+tqdm
+yfinance
+scipy
+python-dateutil
+requests

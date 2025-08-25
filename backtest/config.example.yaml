@@ -1,0 +1,26 @@
+weights:
+  momentum: 0.25
+  trend: 0.20
+  earnings: 0.10
+  options_iv: 0.20
+  sentiment: 0.10
+  sector: 0.15
+
+strategy_rules:
+  iv_rank_threshold: 0.5
+  min_score: 0.55
+  default_dte: 30
+  bull_put:
+    width: 2.0
+    short_pct_otm: 0.15
+  bull_call:
+    width: 2.0
+    long_pct_itm: 0.10
+
+backtest:
+  min_score: 0.55
+  dte: 30
+
+data:
+  provider: "yahoo_proxy"
+  cache_dir: ".cache"

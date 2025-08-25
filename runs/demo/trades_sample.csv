@@ -1,0 +1,4 @@
+open_date,close_date,symbol,strategy,entry,max_profit,max_risk,breakeven,pop,width,pnl
+2024-02-01,2024-02-20,AAPL,bull-put-credit-spread,1.2,120,380,180.5,0.68,5,85.0
+2024-03-05,2024-03-29,MSFT,bear-call-credit-spread,1.05,105,395,420.0,0.64,5,-55.0
+2024-04-10,2024-05-03,TSLA,bull-call-debit-spread,2.1,290,210,185.0,0.54,5,130.0

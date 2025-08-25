@@ -1,0 +1,30 @@
+# Early-Exit Backtest Config
+weights:
+  momentum: 0.2
+  trend: 0.2
+  earnings: 0.2
+  options_iv: 0.2
+  sentiment: 0.1
+  sector: 0.1
+
+backtest:
+  initial_capital: 100000
+  risk_per_trade: 0.02
+  max_positions: 5
+  dte: 30
+  min_score: 0.55
+
+early_exit:
+  credit_spread_profit_target: 0.6   # take 60% of max profit
+  credit_spread_stop_mult: 2.0       # stop if loss ~ 2x credit
+  debit_spread_profit_target: 0.4    # take 40% profit on debit spreads
+  debit_spread_stop: 0.5             # stop at -50% of debit
+  exit_at_dte: 21                    # exit when <= 21 DTE and profitable
+
+strategy_rules:
+  iv_rank_high: 0.6
+  iv_rank_low: 0.3
+
+data:
+  provider: auto
+  cache_dir: .cache

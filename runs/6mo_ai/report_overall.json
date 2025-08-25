@@ -1,0 +1,13 @@
+{
+  "n_score_rows": 504,
+  "n_trades": 311,
+  "start": "2024-08-01",
+  "end": "2025-01-31",
+  "universe_size": 4,
+  "assignment_model": {
+    "enabled": true,
+    "call_exdiv_window_days": 2,
+    "put_deep_itm_threshold": 0.02,
+    "near_expiry_days": 3
+  }
+}
